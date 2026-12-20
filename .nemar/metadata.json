@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "BigP3BCI Study H — 9x8 checkerboard with gaze conditions (16 healthy subjects)",
-  "description": "A P300-based brain-computer interface speller dataset (Study H of the BigP3BCI collection) with EEG from 16 healthy participants. Participants used a 9x8 checkerboard character grid under different gaze conditions. EEG was recorded at 256 Hz from 16 channels with a g.USBamp amplifier, and target and non-target stimulus events are annotated with HED tags. The dataset is a BIDS-formatted derivative of the PhysioNet bigP3BCI release.",
-  "methods_description": "EEG was recorded from 16 channels in a standard 10-20 montage using a g.USBamp (g.tec) amplifier at 256 Hz, with 60 Hz line frequency. Participants completed a P300 speller task on a 9x8 checkerboard grid with online feedback in a laboratory setting. Events were labelled Target or NonTarget, with a calibration-then-test evaluation scheme.",
+  "description": "This dataset contains EEG recordings from 16 healthy participants performing a P300-based brain-computer interface speller task. The task used a 9x8 checkerboard character grid with gaze conditions. Data were recorded at 256 Hz from 16 channels with a g.USBamp amplifier. It is a BIDS-formatted derivative of Study H from the larger bigP3BCI collection, with target and non-target events annotated using HED.",
+  "methods_description": "EEG was recorded with a g.tec g.USBamp from 16 channels placed according to the standard 10-20 montage, sampled at 256 Hz, with a 60 Hz line frequency. Participants completed one session each, with a calibration phase followed by online testing with feedback. Events are coded as Target or NonTarget, with a trial interval of 0-1.0 s.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -28,16 +28,16 @@
       "term": "P300"
     },
     {
-      "term": "brain-computer interface"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     },
     {
       "term": "speller"
     },
     {
       "term": "event-related potentials"
-    },
-    {
-      "term": "gaze conditions"
     },
     {
       "term": "visual perception"
@@ -76,17 +76,19 @@
     "eeg"
   ],
   "sizes": [
-    "1.75 GB (745 files)"
+    "2.16 GB (1489 files)"
   ],
   "formats": [
-    ".bdf",
     ".edf",
+    ".eeg",
     ".json",
     ".md",
     ".tsv",
     ".txt",
+    ".vhdr",
+    ".vmrk",
     ".yaml",
     ".yml"
   ],
-  "source_hash": "1f14e3046ada01cf114540bba241ddbcaee251f65262d2f538ac93b3ba11c04f"
+  "source_hash": "30467b439689310671b8b73530f4fd853d270b998059d16d8d1e8f3bbcb391b4"
 }
